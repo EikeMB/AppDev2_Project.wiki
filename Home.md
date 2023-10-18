@@ -1,4 +1,4 @@
-# [Project Name]**(https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#project-name)
+# [Project Name](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#project-name)
 
 Use the following wiki as a template for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
 
