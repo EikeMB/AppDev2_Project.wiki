@@ -13,7 +13,7 @@ Give the motivations for your project — what inspired it and what you hope to 
 what kind of problem are you trying to solve
 what kind of capability to you want to provide the user
 what kind of experience do you want to give the user.
-[Business Logic Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#business-logic-requirements)
+### [Business Logic Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#business-logic-requirements)
 
 Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
 
