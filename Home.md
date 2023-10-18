@@ -2,7 +2,7 @@
 
 Use the following wiki as a template for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
 
-[Part A: Project Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-a-project-requirements)
+## [Part A: Project Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-a-project-requirements)
 
 Determine and document the requirements for the business logic of your web application for the group project.
 
