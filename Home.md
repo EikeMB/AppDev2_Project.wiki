@@ -61,7 +61,7 @@ Mock-ups: Homepage, Car customization, User Profile
 
 * Front-end: Jetpack Compose for UI development
 
-* Back-end: Node.js, ... , for the server, Firebase for the Database, Visualization, User Authentication
+* Back-end: Kotlin, Firebase for the Database, User Authentication
 
 * Version Control: Git for collaboration
 
