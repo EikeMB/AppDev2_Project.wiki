@@ -28,19 +28,44 @@ We aim to create an application that not only solves the problem of designing a 
 
 ### [Interface Design](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#interface-design)
 
-Describe the inspiration for your interface design. Provide detailed mock-ups of the interface, sufficient to identify the aesthetics and key functionality. This section should clearly inform front-end development.
 
-A mock-up should be given for each key feature.
-Mockups may be created with computer software or hand-drawn.
+Our interface design is inspired by PC part picker website. We aim for a clean and user-friendly interface that allows users to visualize their car config easily. 
+
+Key features will include car visualization and intuitive menu for customization
+
+Mock-ups: Homepage, Car customization, User Profile
+
 ### [Application Features](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#application-features)
 
-Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
+**Must have:**
+
+* User Registration
+
+* Profile Management
+
+* Car Customization Visualization
+
+* Car model selection
+
+* color selection
+
+* accessories and feature selection
+
+**Nice to have:**
+
+* Saved Configs
+
+* Comparison Tool
 
 ### [Coding Techniques/technologies:](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#coding-techniquestechnologies)
 
-The core coding techniques and technologies that will be used should be documented. Document these even if they are largely in line with what we have done in class (i.e., state explicitly that you are using the Jetpack Compose framework). If you are planning to use methods not covered in class, document them in sufficient detail to inform development. Take a look at the [sample compose apps](https://github.com/android/compose-samples/tree/main) we saw in Milestone 1 for inspiration.
+* Front-end: Jetpack Compose for UI development
 
-The goal of this design section is to be as comprehensive as possible in specifying what you will implement and how. But, you are allowed to adapt things as appropriate as development proceeds. E.g., a technique turns out to be too hard, a 3rd party tool doesn’t meet the need the way you thought it would, you identify a new technique that could add some interesting functionality, etc.
+* Back-end: Node.js, ... , for the server
+
+* Database, Visualization, User Authentication
+
+* Version Control: Git for collaboration
 
 ## [Part C: Project Planning](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-c-project-planning)
 
