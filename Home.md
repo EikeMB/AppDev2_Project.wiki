@@ -83,20 +83,35 @@ In this section, we outline a comprehensive development plan for the successful 
 ### [Tasking plan](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#tasking-plan)
 
 Frontend Development:
+
     Design UI components [Assigned to: XXX]
+
     Implement user registration and profile [Assigned to: XXX]
+
     Create car customization interface [Assigned to: XXX]
+
 Backend Development:
+
     Set up Node.js server [Assigned to: XXX]
+
     Implement user authentication [Assigned to: XXX]
+
     Develop API for car customization [Assigned to: XXX]
+
 Integration and Testing:
+
     Integrate frontend and backend [Assigned to: XXX]
+
     Test user registration and login [Assigned to: XXX]
+
     Test car customization and 3D visualization [Assigned to: XXX
+
 Final Polishing and Documentation:
+
     Add nice-to-have features [Assigned to: XXX]
+
     Address any bugs or issues [Assigned to: XXX]
+
     Create user documentation [Assigned to: XXX]
 
 
@@ -104,6 +119,9 @@ Final Polishing and Documentation:
 ### [Coordination plan](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#coordination-plan)
 
 We will use GitHub for version control, creating issues for each task and managing the project board.
-    Daily stand-up meetings will be held to discuss progress, issues, and priorities.
-    Communication will primarily happen through Discord for quick updates and problem-solving.
-    Shared coding sessions will be scheduled as needed to collaborate on challenging tasks.
+
+Daily stand-up meetings will be held to discuss progress, issues, and priorities.
+
+Communication will primarily happen through Discord for quick updates and problem-solving.
+
+Shared coding sessions will be scheduled as needed to collaborate on challenging tasks.
