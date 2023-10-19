@@ -16,7 +16,7 @@ all users must have a name, age, profile picture
 
 all car must have a name, body, engine, wheels, aerodynamic, interior, accessories, car VIN number.
 
-all part must have a model, description, compatibility list.
+all part must have a model, description, price, compatibility list.
 
 all part's model has to be unique.
 
