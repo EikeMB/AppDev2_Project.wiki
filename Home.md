@@ -12,21 +12,19 @@ We aim to create an application that not only solves the problem of designing a 
 
 ### [Business Logic Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#business-logic-requirements)
 
-all users must have a name, age, profile picture
+* all users must have a name, age, profile picture
 
-all car must have a name, body, engine, wheels, aerodynamic, interior, accessories, car VIN number.
+* all car must have a name, body, engine, wheels, aerodynamic, interior, accessories, car VIN number.
 
-all part must have a model, description, price, compatibility list.
+* all part must have a model, description, compatibility list.
 
-all part's model has to be unique.
+* all part's model has to be unique.
 
-all car VIN number must be unique.
+* all car VIN number must be unique.
 
-all username has to be unique.
+* all username has to be unique.
 
 ## [Part B: Interface Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-b-interface-requirements)
-
-Design and document a proposal for a coherent, consistent application that will meet the business logic requirements defined in Part A, as well as the technical, functional and soft requirements of the project
 
 ### [Interface Design](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#interface-design)
 
