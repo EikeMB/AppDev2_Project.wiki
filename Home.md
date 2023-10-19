@@ -87,35 +87,35 @@ In this section, we outline a comprehensive development plan for the successful 
 
 Frontend Development:
 
-    Design UI components [Assigned to: XXX]
+    Design UI components [Assigned to: Yensan]
 
-    Implement user registration and profile [Assigned to: XXX]
+    Implement user registration and profile [Assigned to: Eike]
 
-    Create car customization interface [Assigned to: XXX]
+    Create car customization interface [Assigned to: Kevin]
 
 Backend Development:
 
-    Set up firebase server [Assigned to: XXX]
+    Set up firebase server [Assigned to: Yensan]
 
-    Implement user authentication [Assigned to: XXX]
+    Implement user authentication [Assigned to: Eike]
 
-    Develop API for car customization [Assigned to: XXX]
+    Develop API for car customization [Assigned to: Kevin]
 
 Integration and Testing:
 
-    Integrate frontend and backend [Assigned to: XXX]
+    Integrate frontend and backend [Assigned to: Yensan]
 
-    Test user registration and login [Assigned to: XXX]
+    Test user registration and login [Assigned to: Eike]
 
-    Test car customization and 3D visualization [Assigned to: XXX
+    Test car customization and 3D visualization [Assigned to: Kevin]
 
 Final Polishing and Documentation:
 
-    Add nice-to-have features [Assigned to: XXX]
+    Add nice-to-have features [Assigned to: Yensan]
 
-    Address any bugs or issues [Assigned to: XXX]
+    Address any bugs or issues [Assigned to: Eike]
 
-    Create user documentation [Assigned to: XXX]
+    Create user documentation [Assigned to: Kevin]
 
 
 
