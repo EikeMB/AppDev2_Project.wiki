@@ -78,6 +78,18 @@ In this section, we outline a comprehensive development plan for the successful 
 
 * Milestone 3b: Nov 17 - Frontend Development
 
+* Milestone 3b: Nov 17 - Frontend Development
+
+* Milestone Home: Nov 21 - Homepage
+
+* Milestone Create: Nov 23 - Create page
+
+* Milestone Car Built: Nov 25 - Car page
+
+* Milestone Login : Nov 27 - Login page
+
+* Milestone User : Nov 29 - User page
+
 * Milestone 4a: Dec 1 - Integration and Testing
 
 * Milestone 4b: Dec 7 - Final Polishing and Documentation
