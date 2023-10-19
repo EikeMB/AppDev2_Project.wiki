@@ -92,7 +92,7 @@ Frontend Development:
 
 Backend Development:
 
-    Set up Node.js server [Assigned to: XXX]
+    Set up firebase server [Assigned to: XXX]
 
     Implement user authentication [Assigned to: XXX]
 
