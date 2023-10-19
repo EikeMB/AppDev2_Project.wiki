@@ -67,7 +67,7 @@ Mock-ups: Homepage, Car customization, User Profile
 
 ## [Part C: Project Planning](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-c-project-planning)
 
-Create a development plan for successfully completing the project. The plan must include a timeline, a tasking plan and a coordination plan
+In this section, we outline a comprehensive development plan for the successful completion of the Car Builder App project. This plan encompasses three critical aspects: a well-defined timeline, a detailed tasking plan, and an effective coordination strategy. By addressing these components, we aim to ensure that the project progresses smoothly and efficiently, meeting our objectives within the set deadlines. This plan will guide us from the initial development stages through to the final polishing and documentation phase, helping us manage our resources and efforts effectively.
 
 ### [Timeline](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#timeline)
 
