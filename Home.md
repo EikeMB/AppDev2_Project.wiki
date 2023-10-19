@@ -37,6 +37,7 @@ Mock-ups: Homepage, Car customization, User Profile
 
 ![Main page](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/UI_Main.png)
 ![Other pages](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/Ui_Login_AboutUs.png)
+![User Page](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/UserPage.png)
 
 ### [Application Features](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#application-features)
 
