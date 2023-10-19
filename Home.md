@@ -1,18 +1,15 @@
-# [Project Name](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#project-name)
-
-Use the following wiki as a template for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
+# [The Objectively Best Car Builder](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#project-name)
 
 ## [Part A: Project Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-a-project-requirements)
 
-Determine and document the requirements for the business logic of your web application for the group project.
-
 ### [Introduction and Motivation](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#introduction-and-motivation)
 
-Give the motivations for your project — what inspired it and what you hope to achieve. This should be in-line with the README you created in the previous part of the milestone.
+The Car Builder App is inspired by the need for an easy-to-use tool that allows users to customize and visualize their dream cars
 
-what kind of problem are you trying to solve
-what kind of capability to you want to provide the user
-what kind of experience do you want to give the user.
+We, as car enthusiasts, were motivated behind this project is to offer users the capability to explore various car configurations, experiment with different features, and make informed decisions about their car purchases.
+
+We aim to create an application that not only solves the problem of designing a car but also provides an engaging and interactive experience.
+
 ### [Business Logic Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#business-logic-requirements)
 
 Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
