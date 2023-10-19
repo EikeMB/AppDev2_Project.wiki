@@ -71,24 +71,39 @@ In this section, we outline a comprehensive development plan for the successful 
 
 ### [Timeline](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#timeline)
 
-Indicate the key milestones of the project. You will find the [course calendar](https://michaelhaaf.github.io/5A6-F23/about/calendar) and particularly the [Project Overview](https://michaelhaaf.github.io/5A6-F23/project/01-outline/) useful. Some key milestones to include in your timeline are:
+* Milestone 3a: Nov 3 - Backend Development
 
-Milestone 3a: Nov 3
-Milestone 3b: Nov 17
-Milestone 4a: Dec 1
-Milestone 4b: Dec 7
-Take into account Assignment deadlines from the calendar as well. Note: assignments 2-4 are designed to be complementary with project work — you will be honing skills that you can re-use/adapt for your project naturally throughout the semester. Most classes in late October and throughout November will be available for lab time, as we will have covered most course concepts. Take into account the ### ### [Academic Calendar](https://johnabbott.qc.ca/wp-content/uploads/2023/05/DAY_Academic-Calendar_2023-2024_Final_March_2023.pdf) in your planning.
+* Milestone 3b: Nov 17 - Frontend Development
+
+* Milestone 4a: Dec 1 - Integration and Testing
+
+* Milestone 4b: Dec 7 - Final Polishing and Documentation
+
 
 ### [Tasking plan](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#tasking-plan)
 
-Indicate, as much as possible, all the tasks involved in the project and who those tasks are assigned to. You should break tasks up into subtasks as appropriate. For each task, create an issue on your GitHub Project that corresponds to that task. Each issue should be detailed with a short prose description at least one sentence long. As much as possible, indicate any dependencies between tasks.
+Frontend Development:
+    Design UI components [Assigned to: XXX]
+    Implement user registration and profile [Assigned to: XXX]
+    Create car customization interface [Assigned to: XXX]
+Backend Development:
+    Set up Node.js server [Assigned to: XXX]
+    Implement user authentication [Assigned to: XXX]
+    Develop API for car customization [Assigned to: XXX]
+Integration and Testing:
+    Integrate frontend and backend [Assigned to: XXX]
+    Test user registration and login [Assigned to: XXX]
+    Test car customization and 3D visualization [Assigned to: XXX
+Final Polishing and Documentation:
+    Add nice-to-have features [Assigned to: XXX]
+    Address any bugs or issues [Assigned to: XXX]
+    Create user documentation [Assigned to: XXX]
 
-Ideally, this section of your proposal can link to a set of issues you have created on GitHub.
 
-All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
 
 ### [Coordination plan](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#coordination-plan)
 
-Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
-
-Note: If the coordination plan does not feel like it will work for you (e.g., teammates want to work on the weekend but you have a part-time job), then this is the time to be up-front and tell them what you can commit to and what you can’t (e.g., willing to stay after class twice a week to meet since you can’t make weekends).
+We will use GitHub for version control, creating issues for each task and managing the project board.
+    Daily stand-up meetings will be held to discuss progress, issues, and priorities.
+    Communication will primarily happen through Discord for quick updates and problem-solving.
+    Shared coding sessions will be scheduled as needed to collaborate on challenging tasks.
