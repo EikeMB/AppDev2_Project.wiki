@@ -12,13 +12,12 @@ We aim to create an application that not only solves the problem of designing a 
 
 ### [Business Logic Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#business-logic-requirements)
 
-Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
-
-all entries must have a name and title, but optionally an image
-all users must have a profile indicating their name, age and seating preference
-all spells must have a type, title and area of effect, but may belong to multiple schools
-all artist names must be unique; no two items may be placed in the same location
-Note: This is not a set of “features”. This is a description of your acceptance critera, that is, what your application needs to be able to do in order to be considered a success.
+all users must have a name, age, profile picture
+all car must have a name, body, engine, wheels, aerodynamic, interior, accessories, car VIN number
+all part must have a model, description, compatibility list
+all part's model has to be unique
+all car VIN number must be unique
+all username has to be unique
 
 ## [Part B: Interface Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-b-interface-requirements)
 
