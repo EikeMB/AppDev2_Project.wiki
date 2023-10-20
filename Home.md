@@ -136,8 +136,6 @@ Final Polishing and Documentation:
 
 We will use GitHub for version control, creating issues for each task and managing the project board.
 
-Daily stand-up meetings will be held to discuss progress, issues, and priorities.
+Stand-up meetings will be held every week to discuss progress, issues, and priorities.
 
 Communication will primarily happen through Discord for quick updates and problem-solving.
-
-Shared coding sessions will be scheduled as needed to collaborate on challenging tasks.
