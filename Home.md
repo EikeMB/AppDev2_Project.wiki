@@ -1,4 +1,4 @@
-# [The Objectively Best Car Builder](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#project-name)
+# [The Car Builder](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#project-name)
 
 ## [Part A: Project Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-a-project-requirements)
 
