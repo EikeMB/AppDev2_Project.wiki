@@ -12,7 +12,7 @@ We aim to create an application that not only solves the problem of designing a 
 
 ### [Business Logic Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#business-logic-requirements)
 
-- [ ] all users must have a name, age, profile picture
+- [x] all users must have a name, age, profile picture
 
 - [] all car must have a name, body, engine, wheels, aerodynamic, interior, accessories, car VIN number.
 
