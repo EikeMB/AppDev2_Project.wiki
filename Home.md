@@ -33,9 +33,13 @@ Key features will include car visualization and intuitive menu for customization
 
 Mock-ups: Homepage, Car customization, User Profile
 
-![Main page](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/UI_Main.png)
-![Other pages](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/Ui_Login_AboutUs.png)
-![User Page](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/UserPage.png)
+![Sign In](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/SignInPage.png)
+![Sign Up](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/SignUpPage.png)
+![Main page](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/MainPage.png)
+![Profile Page](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/ProfilePage.png)
+![Builder Page](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/BuilderPage.png)
+![About Us](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/AboutUsPage.png)
+![Summary Page](https://github.com/EikeMB/AppDev2_Project/blob/main/assets/images/SummaryPage.png)
 
 ### [Application Features](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#application-features)
 
