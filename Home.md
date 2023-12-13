@@ -14,15 +14,13 @@ We aim to create an application that not only solves the problem of designing a 
 
 - [x] all users must have a name, age, profile picture
 
-- [] all car must have a name, body, engine, wheels, aerodynamic, interior, accessories, car VIN number.
+- [x] all car must have a name, body, engine, wheels, aerodynamic, interior, accessories.
 
-- [] all part must have a model, description, compatibility list.
+- [x] all part must have a model, description, compatibility list.
 
-- [] all part's model has to be unique.
+- [x] all part's model has to be unique.
 
-- [] all car VIN number must be unique.
-
-- [] all username has to be unique.
+- [x] all username has to be unique.
 
 ## [Part B: Interface Requirements](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#part-b-interface-requirements)
 
@@ -43,21 +41,17 @@ Mock-ups: Homepage, Car customization, User Profile
 
 **Must have:**
 
-- [] User Registration
+- [x] User Registration
 
-- [] Profile Management
+- [x] Profile Management
 
-- [] Car Customization Visualization
+- [x] Car model selection
 
-- [] Car model selection
-
-- [] color selection
-
-- [] accessories and feature selection
+- [x] accessories and feature selection
 
 **Nice to have:**
 
-- [] Saved Configs
+- [x] Saved Configs
 
 - [] Comparison Tool
 
