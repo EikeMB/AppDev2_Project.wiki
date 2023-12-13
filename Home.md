@@ -53,7 +53,7 @@ Mock-ups: Homepage, Car customization, User Profile
 
 - [x] Saved Configs
 
-- [] Comparison Tool
+- [ ] Comparison Tool
 
 ### [Coding Techniques/technologies:](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#coding-techniquestechnologies)
 
@@ -69,21 +69,21 @@ In this section, we outline a comprehensive development plan for the successful 
 
 ### [Timeline](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#timeline)
 
-* Milestone 3a: Nov 3 - Backend Development
+- [x] Milestone 3a: Nov 3 - Backend Development
 
-* Milestone Home: Nov 21 - Homepage
+- [x] Milestone Home: Nov 21 - Homepage
 
-* Milestone Create: Nov 23 - Create page
+- [x] Milestone Create: Nov 23 - Create page
 
-* Milestone Car Built: Nov 25 - Car page
+- [x] Milestone Car Built: Nov 25 - Car page
 
-* Milestone Login : Nov 27 - Login page
+- [x] Milestone Login : Nov 27 - Login page
 
-* Milestone User : Nov 29 - User page
+- [x] Milestone User : Nov 29 - User page
 
-* Milestone 4a: Dec 1 - Integration and Testing
+- [ ] Milestone 4a: Dec 1 - Integration and Testing
 
-* Milestone 4b: Dec 7 - Final Polishing and Documentation
+- [ ] Milestone 4b: Dec 7 - Final Polishing and Documentation
 
 
 ### [Tasking plan](https://github.com/EikeMB/AppDev2_Project/wiki/Home/_edit#tasking-plan)
